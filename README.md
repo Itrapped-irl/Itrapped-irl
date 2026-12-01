@@ -1,6 +1,5 @@
-[![tumblr-963a71b0fe60caa540a1dad7f773dacd-1a76f847-540.png](https://i.postimg.cc/QdxKGHJc/tumblr-963a71b0fe60caa540a1dad7f773dacd-1a76f847-540.png)](https://postimg.cc/kBzgWMZ5)
-[![tumblr-90942c5b9c3b771fbe2e0ac7924a4f90-fc9d51d5-1280.png](https://i.postimg.cc/bNFprrjD/tumblr-90942c5b9c3b771fbe2e0ac7924a4f90-fc9d51d5-1280.png)](https://postimg.cc/VdM3HYvm)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Interstate&weight=100&duration=3000&pause=1000&color=207270&width=435&lines=Oh+how+miserable+you+are%2C+chance)](https://git.io/typing-svg)
+[![61bcedd2-10b3-4f5d-bdb6-b40029118faf.jpg](https://i.postimg.cc/2y6s6k85/61bcedd2-10b3-4f5d-bdb6-b40029118faf.jpg)](https://postimg.cc/Ppg3VkDG)
 <!--
 **Cannibalsobsession/Cannibalsobsession** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
