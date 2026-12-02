@@ -1,5 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Interstate&weight=100&duration=3000&pause=1000&color=207270&width=435&lines=Oh+how+miserable+you+are%2C+chance)](https://git.io/typing-svg)
 [![61bcedd2-10b3-4f5d-bdb6-b40029118faf.jpg](https://i.postimg.cc/2y6s6k85/61bcedd2-10b3-4f5d-bdb6-b40029118faf.jpg)](https://postimg.cc/Ppg3VkDG)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Interstate&weight=100&duration=3000&pause=1000&color=500000&width=435&lines=Yet+you+stayed+what+a+foolish+mistake)](https://git.io/typing-svg)
 <!--
 **Cannibalsobsession/Cannibalsobsession** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
