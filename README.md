@@ -7,7 +7,7 @@
 <br>
 
 ---
-I am 19 y/o ,BUT !!!This account is semi shared with my 13 y/o german cousin. you will most probably nice the duf between her and me.so dont jump me if someone on pt says "they r 13" and not 19 thats my cousin (•⤙•).
+I am 19 y/o ,BUT !!!This account is semi shared with my 13 y/o german cousin. you will most probably notice the difference between her and me.so dont jump me if someone on pt says "they r 13" and not 19 thats my cousin (•⤙•).
 <!--
 **Cannibalsobsession/Cannibalsobsession** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
